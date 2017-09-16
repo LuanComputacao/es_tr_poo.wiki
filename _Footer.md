@@ -1,0 +1,1 @@
+![Pós-graduação em Engenharia de Software - UFPR (2017)](https://avatars1.githubusercontent.com/u/31167783?v=4&s=200)
